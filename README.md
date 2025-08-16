@@ -13,9 +13,9 @@ A modern web application to discover, compare, and choose the perfect school nea
 - 💬 **Community Forum:** Connect with parents and get firsthand insights
 - ⚙️ **Customization:** Personalize your search with custom filters
 
-## Demo
 
-![App Screenshot](public/logo.png)
+
+![App Logo](public/logo.png)
 
 ## Getting Started
 
