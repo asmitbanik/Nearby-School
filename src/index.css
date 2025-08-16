@@ -1,0 +1,193 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-portland-orange: #FF5A36;
+  --color-vivid-yellow: #FFE145;
+  --color-jade: #00A86B;
+  --color-dark-gray: #121212;
+}
+
+body {
+  background-color: var(--color-dark-gray);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #1a1a1a;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #444444;
+}
+
+/* Modal styles */
+.modal-content {
+  background: linear-gradient(145deg, #1a1a1a, #222222);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  box-shadow: 
+    0 20px 25px -5px rgba(0, 0, 0, 0.3),
+    0 10px 10px -5px rgba(0, 0, 0, 0.2),
+    0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+/* Button styles */
+.button-gradient {
+  background: linear-gradient(45deg, var(--color-portland-orange), #ff7b5d);
+  transition: all 0.3s ease;
+}
+
+.button-gradient:hover {
+  background: linear-gradient(45deg, #ff4a23, var(--color-portland-orange));
+  transform: translateY(-1px);
+}
+
+/* Enhanced focus styles */
+.focus-ring {
+  @apply focus:ring-2 focus:ring-[#FF5A36] focus:ring-opacity-50 focus:outline-none;
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(45deg, var(--color-portland-orange), var(--color-vivid-yellow));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glass morphism */
+.glass-morphism {
+  background: rgba(26, 26, 26, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Enhanced animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Enhanced card styles */
+.enhanced-card {
+  background: linear-gradient(145deg, #1a1a1a, #222222);
+  box-shadow: 
+    0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Hover effects */
+.hover-scale {
+  transition: transform 0.2s ease;
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+/* Card hover effects */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Loading animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Chart container styles */
+.chart-container {
+  background: linear-gradient(180deg, #1a1a1a, #222222);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 
+    0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Input styles */
+.input-enhanced {
+  @apply bg-[#333333] border-none rounded-lg px-4 py-2 text-white placeholder-gray-500
+    focus:ring-2 focus:ring-[#FF5A36] focus:ring-opacity-50 focus:outline-none
+    transition-all duration-200;
+}
+
+/* Button styles */
+.btn-primary {
+  @apply px-4 py-2 bg-[#FF5A36] text-white rounded-lg hover:bg-[#ff4a23]
+    transition-colors focus:outline-none focus:ring-2 focus:ring-[#FF5A36]
+    focus:ring-opacity-50 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-secondary {
+  @apply px-4 py-2 bg-[#333333] text-white rounded-lg hover:bg-[#444444]
+    transition-colors focus:outline-none focus:ring-2 focus:ring-[#333333]
+    focus:ring-opacity-50 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+/* Badge styles */
+.badge {
+  @apply inline-flex items-center justify-center px-2 py-1 text-xs font-medium rounded-full;
+}
+
+.badge-primary {
+  @apply bg-[#FF5A36] text-white;
+}
+
+.badge-secondary {
+  @apply bg-[#FFE145] text-gray-900;
+}
+
+.badge-success {
+  @apply bg-[#00A86B] text-white;
+}
+
+/* Progress bar */
+.progress-bar {
+  @apply h-2 bg-[#333333] rounded-full overflow-hidden;
+}
+
+.progress-bar-fill {
+  @apply h-full transition-all duration-300 ease-out;
+}
